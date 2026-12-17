@@ -450,6 +450,10 @@ def process_cost_anomaly_message(record_timestamp, record_message):
 # BUILD SES MESSAGE
 def process_ses_message(record_timestamp, record_message):
 
+    if record_message['notificationType'] == "AmazonSnsSubscriptionSucceeded":
+        print(f"SES subscription confirmation ignored: {record_message.get('message')}")
+        return None
+
     region = os.environ['AWS_REGION']
     source = record_message['mail']['source']
     level = record_message['notificationType']
