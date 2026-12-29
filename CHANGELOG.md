@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/gocloudLa/terraform-aws-wrapper-notifications/compare/v1.4.2...v1.4.3) (2026-12-27)
+
+
+### Bug Fixes
+
+* **lambda:** add sns subscription ingored message ([#30](https://github.com/gocloudLa/terraform-aws-wrapper-notifications/issues/30)) ([7596209](https://github.com/gocloudLa/terraform-aws-wrapper-notifications/commit/759620907303db01fff26ff093e500deb23481c5))
+
 ## [1.4.2](https://github.com/gocloudLa/terraform-aws-wrapper-notifications/compare/v1.4.1...v1.4.2) (2026-11-03)
 
 
